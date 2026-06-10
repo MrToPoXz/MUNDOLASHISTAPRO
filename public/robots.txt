@@ -1,0 +1,5 @@
+# robots.txt for https://mundolashistapro.com
+User-agent: *
+Allow: /
+
+Sitemap: https://mundolashistapro.com/sitemap.xml

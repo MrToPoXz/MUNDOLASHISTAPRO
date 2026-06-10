@@ -1,0 +1,54 @@
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@500;600;700&family=Playball&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Instrument Serif", Georgia, serif;
+  --font-cursive: "Dancing Script", cursive;
+  --font-logo: "Playball", cursive;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* Custom beauty and luxury-inspired rose pink tone matching the photo */
+  --color-gold-50: #fff5f6;
+  --color-gold-100: #ffeaed;
+  --color-gold-200: #ffd4db;
+  --color-gold-500: #e05a76;
+  --color-gold-600: #cc4964;
+  --color-gold-700: #b53852;
+  
+  /* Rich warm brand accents */
+  --color-rose-brand: #e05a76;
+  --color-rose-active: #cc4964;
+  --color-rose-light: #fff2f4;
+  --color-beauty-dark: #241416;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: #fff5f6; /* Elegant soft cosmetic pink/white bg */
+  color: #241416;
+  margin: 0;
+  padding: 0;
+}
+
+/* Custom logo font styling mimicking the image */
+.text-logo {
+  font-family: "Playball", "Dancing Script", cursive;
+}
+
+/* Scrollbars matching the pink aesthetic */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #fff5f6;
+}
+::-webkit-scrollbar-thumb {
+  background: #ffd4db;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #e05a76;
+}
+
